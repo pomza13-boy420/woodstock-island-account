@@ -1,0 +1,19 @@
+:root{--ink:#2b1d12;--soft:#6b5442;--paper:#fff8ea;--line:#e2cfae;--gold:#b86a0c;--red:#a8281e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 "Noto Sans Thai","Leelawadee UI",Thonburi,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 72px}
+h1{font-size:28px;line-height:1.35;margin:0 0 8px}
+h2{font-size:20px;margin:36px 0 8px}
+p,ul{margin:0 0 12px}ul{padding-left:22px}
+.muted{color:var(--soft);font-size:15px}
+a{color:var(--gold)}
+table{border-collapse:collapse;width:100%;margin:8px 0 12px}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:9px 12px 9px 0}
+label{display:block;font-weight:600;margin:20px 0 6px}
+input{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--soft);border-radius:8px;background:#fff;color:inherit}
+input[type=checkbox]{width:auto;margin-right:8px}
+button{font:inherit;font-weight:600;margin-top:16px;padding:11px 20px;border:0;border-radius:8px;background:var(--gold);color:#fff;cursor:pointer}
+button.bad{background:var(--red)}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #2f8f83;outline-offset:2px}
+[hidden]{display:none}
+#msg{margin-top:20px;font-weight:600}
